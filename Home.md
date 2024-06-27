@@ -6,22 +6,22 @@ Running Docker in root-less mode has several advantages. It helps to improve the
 
 Here is an example of running Docker in root-less mode:
 
-**1) Install Docker and its dependencies:**
+1) Install Docker and its dependencies:
 
 `sudo apt-get update`
 `sudo apt-get install -y docker.io`
 
-**2) Create a new group called “docker”:**
+2) Create a new group called “docker”:
 
 sudo groupadd docker
 
-**3) Add your user account to the “docker” group:**
+3) Add your user account to the “docker” group:
 
 `sudo usermod -aG docker $USER`
 
-**4) Log out and log back in for the changes to take effect.**
+4) Log out and log back in for the changes to take effect.
 
-**5) Test that Docker is running in root-less mode by running a container:**
+5) Test that Docker is running in root-less mode by running a container:
 
 `docker run hello-world`
 
