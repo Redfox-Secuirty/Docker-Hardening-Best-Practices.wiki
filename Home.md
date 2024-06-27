@@ -99,10 +99,15 @@ There are several ways to add the –no-new-privileges flag to a Docker containe
 3) In the Docker Compose file:
 
 `version: "3"`
+
 `services:`
+
   `nginx:`
+
     `image: nginx`
+
     `command: ["nginx", "-g", "daemon off;"]`
+
     `no_new_privileges: true`
 
 Adding the –no-new-privileges flag is a simple but effective way to prevent privilege escalation attacks and improve the security of your Docker environment.
